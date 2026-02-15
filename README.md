@@ -6,6 +6,7 @@
 
 ## Projects
 - House Price Prediction
+- Salary prediction
 - Spam Detection
 - Student Performance Analysis
 
